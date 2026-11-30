@@ -4,8 +4,7 @@
 Desarrolladora orientada a la creación de soluciones digitales eficientes: diseño de arquitecturas backend, APIs RESTful, modelado de bases de datos, automatización de procesos e integración con ciberseguridad.
 
 📍 Las Heras, Santa Cruz, Argentina
-🎓 Estudiante avanzada en Tecnologías de Programación.
-💼 Enfocada en: Desarrollo Backend, Automatización, Cloud y Soluciones aplicadas a la Industria Energética (Oil & Gas).
+💼 Enfocada en: Backend
 
 ---
 
