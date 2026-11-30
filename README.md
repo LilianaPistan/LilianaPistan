@@ -13,7 +13,7 @@ Desarrolladora orientada a la creación de soluciones digitales eficientes: dise
 - 🔭 Actualmente trabajando en: Servicios backend con FastAPI/Flask, diseño de APIs REST y modelado de datos.
 - ⚙️ Especial interés en: Industria energética (Oil & Gas), infraestructura cloud y seguridad de sistemas.
 - 🌱 En formación continua: Ciberseguridad ofensiva / Kali Linux, Oracle Cloud y análisis de datos.
-- 📫 Contacto directo: lilipistan27@email.com |LinkedIn: https://linkedin.com/in/liliana-pistan89
+- 📫 Contacto directo: lilipistan27@gmail.com |LinkedIn: https://linkedin.com/in/liliana-pistan89
 
 ---
 
