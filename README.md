@@ -79,7 +79,7 @@ Programadora formada en la Tecnicatura Universitaria en Tecnologías de Programa
 ---
 
 ### 🎓 Formación & Certificaciones
-- **Tecnicatura Universitaria en Tecnologías de Programación** — Universidad Provincial del Sudoeste (UPSO) *(egreso: diciembre 2026)*
+- **Tecnicatura Universitaria en Tecnologías de Programación** — Universidad Provincial del Sudoeste (UPSO)
 - **Oracle Cloud Infrastructure 2025 Certified Foundations Associate** — Oracle University (2025)
 - **Programación Full Stack** — Fundación Potrero Digital (2023)
 - **SAP MM (Gestión de Materiales)** · **Ciberseguridad (Cisco / Coursera)** · **Cursos del sector petrolero (UNPA)**
