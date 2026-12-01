@@ -1,7 +1,7 @@
 # ¡Hola! Soy Liliana Pistán 👋
 ### Programadora · Desarrolladora Backend & Web | Python · SQL/MySQL · APIs REST · Análisis de Datos
 
-Programadora formada en la **Tecnicatura Universitaria en Tecnologías de Programación, con experiencia freelance desde 2023 en desarrollo de aplicaciones web, móviles y APIs REST. Orientada a construir soluciones confiables, bases de datos relacionales bien modeladas, automatización de procesos y buenas prácticas de seguridad.
+Programadora formada en la Tecnicatura Universitaria en Tecnologías de Programación, con experiencia freelance desde 2023 en desarrollo de aplicaciones web, móviles y APIs REST. Orientada a construir soluciones confiables, bases de datos relacionales bien modeladas, automatización de procesos y buenas prácticas de seguridad.
 
 📍 **Las Heras, Santa Cruz, Argentina**  
 💼 **Enfoque:** Desarrollo Backend & Web · Bases de Datos · APIs REST · Análisis de Datos · Ciberseguridad
